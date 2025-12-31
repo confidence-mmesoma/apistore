@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Store</title>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="productWrapper">
+        <nav class="nav-bar">
+            <div class="leftNav">
+                <img src="./assets/image-removebg-preview (5).png" alt="">
+            </div>
+            <div class="menuIcon" id="menuIcon">
+                <ion-icon name="menu-outline"></ion-icon>
+            </div>
+            <div class="mobileMenu" id="mobileMenu">
+                <ul class="navLinks">
+                    <li><a href="" class="active">Home</a></li>
+                    <li><a href="">Product</a></li>
+                    <li><a href="">AboutUs</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+                <p class="pro">Profile</p>
+            </div>
+        </nav>
+
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+
+                <!-- Slides -->
+                <div class="swiper-slide">
+                    <div class="mainImg">
+                        <div class="swiperText">
+                            <p>OUR <br>COLLECTION</p>
+                        </div>
+                        <img src="./assets/download (10).jpeg" class="show" alt="">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="mainImg">
+                        <div class="swiperText">
+                            <p>OUR <br>COLLECTION</p>
+                        </div>
+                        <img src="./assets/download (11).jpeg" class="show" alt="">
+                    </div>
+                </div>
+                <div class="swiper-slide"><img src="./assets/image.png" alt=""></div>
+
+                ...
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="introText">
+            <h2>SHOP LUXURY</h2>
+            <hr>
+        </div>
+
+        <a href="product.html" class="cards-row">
+            <div class="cards" id="cards">
+                <img src="./assets/image-removebg-preview (4).png" alt="" id="Img">
+                <div class="card">
+                    <div class="name1price">
+                        <div>
+                            <h4 id="name">Elegant Dress</h4>
+                        </div>
+                        <div>
+                            <p class="price">₦ 26,100.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="rating">
+                    <div class="rate">
+                        <p>&#9733; &#9733; &#9733; &#9733; 3.9</p>
+                    </div>
+                    <div class="count">
+                        <p>120</p>
+                    </div>
+                </div>
+                <button>Add To Cart</button>
+            </div>
+        </a>
+
+        <div class="aboutUs">
+            <div class="aboutImg">
+                <div class="hoverText">Shop the Latest Collection, Built for creators and trendsetters. Our pieces blend
+                    comfort with bold design, giving you style that speaks without saying a word.</div>
+            </div>
+            <div class="aboutText">
+                <h1>ABOUT US
+                    <hr>
+                </h1>
+                <h1 class="boutus">ABOUT US
+                    <hr>
+                </h1>
+                <div class="text">
+                    <p>We create stylish, everyday pieces designed to make you feel confident. Quality, comfort, and
+                        effortless fashion—made just for you. Our collection is crafted with attention to detail,
+                        timeless style, and premium comfort. Fashion that elevates your everyday look.</p>
+                </div>
+            </div>
+        </div>
+        <!-- ==================Contact-Us==================== -->
+        <!-- =============================================== -->
+        <div class="Us">
+            <h1>Contact Us</h1>
+        </div>
+        <div class="contactUs">
+            <div class="formWrapper">
+                <form action="">
+                    <div class="userName">
+                        <label>Name</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="userName">
+                        <label>Email</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="userName">
+                        <label>MessageUs</label>
+                        <textarea> </textarea>
+                    </div>
+                    <button>SEND MESSAGE</button>
+                </form>
+            </div>
+
+            <div class="getInTouch">
+                <div class="inTouch">
+                    <p class="testy">TESTIMONIALS</p>
+                    <h2>Get In Touch.</h2>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam animi veritatis, modi accusantium
+                        tempora laborum dicta cum ullam quidem vitae eum, porro voluptas, blanditiis provident rerum
+                        nostrum eos numquam nobis.</p>
+                    <div class="reachUs">
+                        <div class="location">
+                            <div><ion-icon name="location"></ion-icon></div>
+                            <div>
+                                <h4>Office Address</h4>
+                                <p>No.1 Awolowo.</p>
+                            </div>
+                        </div>
+                        <div class="location">
+                            <div><ion-icon name="call"></ion-icon></div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+234 904 269 7024.</p>
+                            </div>
+                        </div>
+                        <div class="location">
+                            <div><ion-icon name="mail"></ion-icon></div>
+                            <div>
+                                <h4>Mail Us</h4>
+                                <p>support@confy.com.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <div class="footerContent">
+                <div class="footerText">
+                    <h2>CartyClothing
+                        <hr>
+                    </h2>
+                    <p class="testy">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem repudiandae alias
+                        ad, eveniet dolor veritatis eius aut quaerat molestiae cum tempore, temporibus facere voluptatum
+                        praesentium recusandae at deserunt ullam beatae.</p>
+                    <div class="socials">
+                        <a href=""><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href=""><ion-icon name="logo-linkedin"></ion-icon></a>
+                        <a href=""><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href=""><ion-icon name="logo-twitter"></ion-icon></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="store.js"></script>
+</body>
+
+</html>
